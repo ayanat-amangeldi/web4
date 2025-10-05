@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Part 3 — Task 4: Restaurant Manager Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><span style="color:#8a7bd9;">RestoPortfolio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portfolioNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-spacer"></div>
+
+  <!-- Main -->
+  <main class="container py-4">
+    <div class="row g-4">
+      <!-- Left: Projects -->
+      <section id="projects" class="col-12 col-lg-8">
+        <div class="portfolio-title">
+          <h2 class="mb-3">Portfolio Projects</h2>
+          <span class="badge-soft">RMS Theme</span>
+        </div>
+
+        <div class="row g-3">
+          <!-- Cards via Bootstrap Grid -->
+          <div class="col-12 col-sm-6">
+            <div class="card h-100">
+              <h3>Order & Table Management</h3>
+              <p>Mini RMS prototype: create orders, assign tables, track status.</p>
+              <ul>
+                <li>Tech: HTML, CSS, JS</li>
+                <li>Features: CRUD, filters</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="card h-100">
+              <h3>Menu Editor</h3>
+              <p>Manage items, prices, categories, availability with responsive UI.</p>
+              <ul>
+                <li>Tech: Bootstrap Grid</li>
+                <li>Features: Cards, modals</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="card h-100">
+              <h3>Reservation Planner</h3>
+              <p>Capacity management and time slots optimized for peak hours.</p>
+              <ul>
+                <li>Tech: Media Queries</li>
+                <li>Features: Calendar layout</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="card h-100">
+              <h3>Sales Analytics</h3>
+              <p>Dashboards for top dishes, revenue trends, seasonal patterns.</p>
+              <ul>
+                <li>Tech: JS charts (placeholder)</li>
+                <li>Features: Cards + grid</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Sidebar -->
+      <aside id="about" class="col-12 col-lg-4">
+        <div class="sidebar">
+          <h2>About Me</h2>
+          <p><strong>Ayanat Amangeldi</strong> — Restaurant Management & Front-End student.</p>
+          <p>Focus: responsive UI for RMS (orders, menu, reservations, analytics).</p>
+          <hr/>
+          <h3>Skills</h3>
+          <ul>
+            <li>HTML/CSS, Media Queries</li>
+            <li>Bootstrap Grid & Navbar</li>
+            <li>Basic JS</li>
+          </ul>
+          <hr/>
+          <h3 id="contact">Contact</h3>
+          <p>Email: ayaa@eee.com<br>Phone: +7 (___) ___-__-__</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container py-4">
+    <hr/>
+    <p>© 2025 AYA • Group <SE-2429></p>
+  </footer>
+
+  <!-- Custom media queries for fonts/spacing (Task 4 доп.настройки) -->
+  <style>
+    @media (max-width: 599px) {
+      main h2 { font-size: 22px; }
+      .card { padding: 14px; }
+    }
+    @media (min-width: 600px) and (max-width: 991px) {
+      main h2 { font-size: 24px; }
+    }
+    @media (min-width: 992px) {
+      main h2 { font-size: 26px; }
+    }
+  </style>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
